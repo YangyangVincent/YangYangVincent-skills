@@ -1,0 +1,4 @@
+interface:
+  display_name: "Angst Plot Screenwriting V4"
+  short_description: "用24种刀法设计虐心剧情，强化人物愿望、因果反差、情绪铺垫与余痛。"
+  default_prompt: "用 $angst-plot-screenwriting-v4 改写下面的故事，保留原结局，用一个前后呼应的动作表现遗憾。"
