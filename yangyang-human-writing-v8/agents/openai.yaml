@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yangyang Human Writing V8"
+  short_description: "用羊羊Vincent的表达方式写文章与自媒体文案，专业自然、有判断、有活人感"
+  default_prompt: "用 $yangyang-human-writing-v8 把下面这段改成一条朋友圈，保留原意，写得像在跟朋友聊天。"
