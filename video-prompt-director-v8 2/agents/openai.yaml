@@ -1,4 +1,0 @@
-interface:
-  display_name: "Video Prompt Director V8"
-  short_description: "根据参考图、首尾帧或文字分镜生成含动作、运镜和声音的中文视频提示词"
-  default_prompt: "用 $video-prompt-director-v8 根据这张图写一段 8 秒视频提示词，镜头缓慢推近，人物回头看向窗外。"
