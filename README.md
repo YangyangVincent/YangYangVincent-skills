@@ -8,21 +8,26 @@
 
 ## 复制给 Agent 安装
 
-适用于支持 `SKILL.md`、能访问 GitHub 且可以在本地安装技能的 Agent。访问私有仓库时，Agent 使用的 GitHub 账号需要有读取权限。
-
-复制下面整段发送给 Agent 即可发起安装。
+如果你的 Agent 能访问 GitHub 并在本地安装技能，复制下面整段发给它：
 
 ```text
-请帮我安装 Angst Plot Screenwriting V4。仓库是 https://github.com/YangyangVincent/YangYangVincent-skills ，分支是 main，技能目录是 angst-plot-screenwriting-v4。请使用你支持的技能安装方式，只安装这个目录，保留 agents 子目录。如果已有同名技能，先比较内容，有差异时问我是否更新。装好后检查 SKILL.md 里的名称，告诉我安装位置和调用方式。如果没有仓库读取权限，请提示我上传 ZIP 包。
+请帮我安装 Angst Plot Screenwriting V4。
+仓库：https://github.com/YangyangVincent/Skills
+分支：main
+只安装这个目录：angst-plot-screenwriting-v4
+请保留 SKILL.md 和 agents 子目录。如果已有同名技能，请先比较内容，有差异时问我是否更新。
+安装后请核对技能名称，告诉我安装位置和调用方式。如果无法读取仓库，请提示我上传 ZIP 包。
 ```
 
-**也可以用压缩包安装。** [下载英文版 ZIP](./angst-plot-screenwriting-v4.zip)，将文件发给 Agent，附上这句话。
+**用 ZIP 安装：** [下载 Angst Plot Screenwriting V4 安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip)，把 ZIP 发给 Agent，并附上下面这段话：
 
 ```text
-请把附件中的 angst-plot-screenwriting-v4 文件夹安装到你的个人技能目录，保留文件夹结构。若已存在同名技能，请先询问我是否更新。安装完成后请验证技能名称并告诉我怎样调用。
+请解压附件，把 angst-plot-screenwriting-v4 文件夹安装到你的个人技能目录。
+请保留 SKILL.md 和 agents 子目录。如果已有同名技能，请先比较内容，有差异时问我是否更新。
+安装后请核对技能名称，告诉我安装位置和调用方式。
 ```
 
-安装后如果技能列表没有刷新，请打开新对话再试。只支持聊天、不能读写本地文件的工具无法自动安装。
+安装后如果技能列表没有刷新，请打开新对话再试。只能聊天、无法读写本地文件的工具不能自动安装技能。
 
 ## 怎么用
 
@@ -52,6 +57,6 @@
 
 - [技能正文](./angst-plot-screenwriting-v4/SKILL.md) · 24 种刀法、创作方法和改稿自检
 - [界面配置](./angst-plot-screenwriting-v4/agents/openai.yaml) · 显示名称、简介和默认提示词
-- [独立安装包](./angst-plot-screenwriting-v4.zip) · 解压后与仓库里的技能目录一致
+- [独立安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip) · 解压后与仓库里的技能目录一致
 
 原创作者为羊羊Vincent、羊羊AIGC。**仅供学习交流，不可商用。**
