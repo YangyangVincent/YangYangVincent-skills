@@ -1,3 +1,5 @@
+[刀子剧情编剧 V4](#angst-plot-screenwriting-v4) · [小红书内容风控专家 V6](#xiaohongshu-content-audit-v6)
+
 # Angst Plot Screenwriting V4
 
 **刀子剧情编剧 · 羊羊Vincent / 羊羊AIGC**
@@ -47,5 +49,33 @@
 - [技能正文](./angst-plot-screenwriting-v4/SKILL.md) · 24 种刀法、创作方法和改稿自检
 - [界面配置](./angst-plot-screenwriting-v4/agents/openai.yaml) · 显示名称、简介和默认提示词
 - [独立安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip) · 解压后与仓库里的技能目录一致
+
+原创作者为羊羊Vincent、羊羊AIGC。**仅供学习交流，不可商用。**
+
+---
+
+# Xiaohongshu Content Audit V6
+
+**小红书内容风控专家 · 羊羊Vincent / 羊羊AIGC**
+
+发布小红书笔记或品牌合作内容前，把文案、图片、视频或音频发给 Agent。它会对照小红书规则和中国广告法律，标出问题位置，区分明确违规、潜在风险和待核实项，并给出依据和修改建议。
+
+## 复制给 Agent 安装
+
+```text
+请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/xiaohongshu-content-audit-v6
+```
+
+或[下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/xiaohongshu-content-audit-v6.zip)，发给 Agent 并附上这句话：
+
+```text
+请帮我安装附件中的 Skill。
+```
+
+## 怎么用
+
+```text
+用 $xiaohongshu-content-audit-v6 审核这篇小红书合作笔记，标出风险原句、风险等级和依据，再给我一版保留原语气的改法。
+```
 
 原创作者为羊羊Vincent、羊羊AIGC。**仅供学习交流，不可商用。**

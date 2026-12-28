@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xiaohongshu Content Audit V6"
+  short_description: "结合中国广告法与小红书规则审核多媒体内容，定位风险并提供依据和修改建议"
+  default_prompt: "使用 $xiaohongshu-content-audit-v6 按中国广告法律及小红书规则双重审核我提交的内容，指出位置、风险、条款和修改建议。"
+policy:
+  allow_implicit_invocation: true

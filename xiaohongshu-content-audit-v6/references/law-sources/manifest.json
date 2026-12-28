@@ -1,0 +1,90 @@
+[
+  {
+    "id": "advertising-law",
+    "title": "中华人民共和国广告法",
+    "version": "法律；2021年4月29日第二次修正",
+    "url": "https://www.fy.gov.cn/InKnowledgeBase/show/25174.html",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "6dfc752d0f733681b2a2cb59d6386e80ce3b64a46b3dbb1b613fb421f41cd830",
+    "text_file": "advertising-law.md",
+    "raw_file": "advertising-law.html",
+    "scope": "官方正文文本及原HTML"
+  },
+  {
+    "id": "absolute-terms",
+    "title": "广告绝对化用语执法指南",
+    "version": "执法指南；2023年第6号，公告落款2023年2月25日",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2023/art_64279265c896452f8f638f2de12b8003.html",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "0c31722d20830ddc71f08b7fe4545f9799f2928f092f6f11003b2c9be784b342",
+    "text_file": "absolute-terms.md",
+    "raw_file": "absolute-terms.html",
+    "scope": "官方正文文本及原HTML"
+  },
+  {
+    "id": "internet-advertising",
+    "title": "互联网广告管理办法",
+    "version": "部门规章；总局令第72号，2023年5月1日施行",
+    "url": "https://www.gov.cn/gongbao/2023/issue_10506/202306/content_6885261.html",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "7bb826704e683874675601ec820e66d8cd2d684a6f025eefb7ac9e5aabd299ee",
+    "text_file": "internet-advertising.md",
+    "raw_file": "internet-advertising.html",
+    "scope": "官方正文文本及原HTML"
+  },
+  {
+    "id": "ad-identification",
+    "title": "互联网广告可识别性执法指南",
+    "version": "执法指南；2024年8月22日",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202408/content_6970377.htm",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "e52ac43fa3d905d327db072114c17a9205c9242d3c7569ac239b9231e5cc1172",
+    "text_file": "ad-identification.md",
+    "raw_file": "ad-identification.html",
+    "scope": "官方正文文本及原HTML"
+  },
+  {
+    "id": "advertising-citations",
+    "title": "广告引证内容执法指南",
+    "version": "执法指南；2026年第20号，2026年6月3日落款，6月12日发布",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/ggjgs/art/2026/art_8962fc1e4eb44a87b93d265af43b6940.html",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "ffedb5c5563ee5c7c6c40cda8231f4f053a6d70f475b87038c78959743898c59",
+    "text_file": "advertising-citations.md",
+    "raw_file": "advertising-citations.html",
+    "scope": "官方正文文本及原HTML"
+  },
+  {
+    "id": "food-safety",
+    "title": "中华人民共和国食品安全法",
+    "version": "法律；2025年9月12日第三次修正",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_6bff4ef87291497fa72949e1fc88efb5.html",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "9c349d810fe8ccf712d335738ab0915f22aee05de7a95dccd81a167c0abed807",
+    "text_file": "food-safety.md",
+    "raw_file": "food-safety.html",
+    "scope": "第73—82条正文摘录，原HTML完整"
+  },
+  {
+    "id": "cosmetics",
+    "title": "化妆品监督管理条例",
+    "version": "行政法规；国务院令第727号，2021年1月1日施行",
+    "url": "https://www.gov.cn/zhengce/content/2020-06/29/content_5522593.htm",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "a298cdcd602531dcd5dafbe84b89cf749d15237118dbaad112269690905da648",
+    "text_file": "cosmetics.md",
+    "raw_file": "cosmetics.html",
+    "scope": "官方正文文本及原HTML"
+  },
+  {
+    "id": "livestream-commerce",
+    "title": "直播电商监督管理办法",
+    "version": "部门规章；总局、网信办令第117号，2026年2月1日施行",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_ce66ea61fcec4583b5dbd677f470088b.html",
+    "checked_at_beijing": "2026-12-04",
+    "raw_sha256": "a300ebba9c1f9d9a20e94e569587c18d97c714eec47b34120fee9879a4bf62fa",
+    "text_file": "livestream-commerce.md",
+    "raw_file": "livestream-commerce.html",
+    "scope": "官方正文文本及原HTML"
+  }
+]

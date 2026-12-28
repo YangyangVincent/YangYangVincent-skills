@@ -1,0 +1,847 @@
+{
+  "source_url": "https://pgy.xiaohongshu.com/help/detail?id=9dc88838d2254b3f33b469c4a1232651&userType=6",
+  "retrieved_date": "2026-12-03",
+  "official_update_time_beijing": "2026-10-20 17:08:30",
+  "official_updateTime": 1792487310825,
+  "content_sha256": "bb29b5fda4765e384c43f911deee711faffa4445cd4b0acc5d9eb0a58440bbd0",
+  "image_nodes": 118,
+  "additional_paragraph_url_images": 1,
+  "images": [
+    {
+      "id": "IMG001",
+      "node_type": "image",
+      "blockId": "70a377ce0ba3e590c6f04a7066d2d558",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc25k3ehk08f34j9g?sign=1796930834-NDNlZDMyYmItNDYzYy00MDE4LTliYTUtOTEyNjM4NzFkMjI5-e9430e53cf7c95b88114ed034d55c9f4-2bdbc4adb27d04c191029156d1b99532&imageView2/2/w/1600",
+      "description": "产品宣称适用于所有人、无论年龄性别均可使用，示范适用人群保证。"
+    },
+    {
+      "id": "IMG002",
+      "node_type": "image",
+      "blockId": "6936b123a565cdf12dbc1d44c13466ff",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc26ev4hk0dh60qd4?sign=1796930834-OTU0MTdjMzQtYWZkNy00ZDZiLWE2YTctMzliZmZhZGU0YjA4-e9430e53cf7c95b88114ed034d55c9f4-cabf5d858de8e1bd9265a75fb8e018f1&imageView2/2/w/1600",
+      "description": "饮品宣称每一杯都完美、每次最佳，示范品质绝对保证。"
+    },
+    {
+      "id": "IMG003",
+      "node_type": "image",
+      "blockId": "6ffb613badd1d8e06050386e57cbd7f5",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc27evqhk0fisncqs?sign=1796930834-NDlmNjA3YWItYTgyYy00ZTY2LTg4MjgtMjU0MzEwMzE1MDU5-e9430e53cf7c95b88114ed034d55c9f4-6ba5a2f4e0c79690e0d876b6b0b784ad&imageView2/2/w/1600",
+      "description": "洁牙服务宣传不满意全额退费，示范效果与退款保证；须结合原文口径冲突判断。"
+    },
+    {
+      "id": "IMG004",
+      "node_type": "image",
+      "blockId": "de9cd70d2777f997a9d0bb566dee929f",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5sum591k03tmokto?sign=1796930834-ZDhkMThiZGEtNjNkNi00MjAyLWJjMmYtOTE4NDZlMGFlMjRj-e9430e53cf7c95b88114ed034d55c9f4-b9fde7917358bc88f4cf69d36090b64a&imageView2/2/w/1600",
+      "description": "草本产品宣称增强免疫力，示范普通食品保健功效宣称。"
+    },
+    {
+      "id": "IMG005",
+      "node_type": "image",
+      "blockId": "b37514583b3b138ec5073be353c4a4f7",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5svmg01k008i0ac8?sign=1796930834-MDM3MDQ3ZmItNmU4Zi00OTViLTk3N2QtYjIzYWI2ZjZhOTc2-e9430e53cf7c95b88114ed034d55c9f4-18cdf0e08cc52cb457fa8bf5a8432484&imageView2/2/w/1600",
+      "description": "产品包装和画面同时展示增强免疫力、调节肠道、延缓衰老，包装也属于审核范围。"
+    },
+    {
+      "id": "IMG006",
+      "node_type": "image",
+      "blockId": "63ab0c084fe0ce0915fa3ca4f00e9f64",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5tcdtr1k06i4r3vc?sign=1796930834-MDU1YmRlZGUtYjYyYi00NTA1LTk3YzAtOGEwYjkzOTRmM2Vh-e9430e53cf7c95b88114ed034d55c9f4-0d8b7f5291cfbef45106a4a24cedba63&imageView2/2/w/1600",
+      "description": "产品配细胞示意图，宣称细胞再生、创伤修复和临床愈合效果，示范医疗暗示。"
+    },
+    {
+      "id": "IMG007",
+      "node_type": "image",
+      "blockId": "827a2abb821623e916cc2f0ab197bc41",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5tdo3u1k0eqrddv8?sign=1796930834-MjBlNzVjZTYtMDUzMy00MTVmLWI1MTktMTdlMjJiNjRkZTgx-e9430e53cf7c95b88114ed034d55c9f4-a18806f6474b7fa9eefe9e993f02b618&imageView2/2/w/1600",
+      "description": "治疗、医治、愈合等词与商品及组织修复图关联，示范医疗功效宣称。"
+    },
+    {
+      "id": "IMG008",
+      "node_type": "image",
+      "blockId": "1866fc80893be401856ca800c1032f4a",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5teha5hk0fga31v8?sign=1796930834-NjhhYmFjNTAtZGZhNi00ZjNlLWFlNmEtOGE2MmVhMDk4M2Ix-e9430e53cf7c95b88114ed034d55c9f4-b663b8475eb95a548edff06dc40724b2&imageView2/2/w/1600",
+      "description": "产品外包装标注药品成分，示范需核实成分身份及医疗化表达。"
+    },
+    {
+      "id": "IMG009",
+      "node_type": "image",
+      "blockId": "20403131c656016aaf40dfcf439f34b7",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uiv1r1k0cjn7fto?sign=1796930834-ZmRmMTVjOTgtZGM2YS00MmI5LWE0ZDUtZGEyZGExODE1ZGUz-e9430e53cf7c95b88114ed034d55c9f4-33f4479db4af8b85bf8f5f000d8ff321&imageView2/2/w/1600",
+      "description": "普通产品面向疾病患者，声称针对性改善症状，示范疾病与产品关联。"
+    },
+    {
+      "id": "IMG010",
+      "node_type": "image",
+      "blockId": "d1a11c39ea216d85eb284d8a028800b9",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uj4a71k0aelcvoc?sign=1796930834-NjFkOGM0ZDQtY2FmYy00NzllLTllZTktYWI2NmM5ZGVlYTM3-e9430e53cf7c95b88114ed034d55c9f4-d00bbaec73c86219971af8ff386c143c&imageView2/2/w/1600",
+      "description": "高血压、降压药物等元素与商品同屏，示范治疗暗示。"
+    },
+    {
+      "id": "IMG011",
+      "node_type": "image",
+      "blockId": "83b6a6735048cf0a9249184707fb9c04",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5ujc9l1k030v2qbk?sign=1796930834-ZDQxYTNjYTYtZjU5Zi00ODkyLWE3ZjUtZWQ2YmYxNjQyZDU5-e9430e53cf7c95b88114ed034d55c9f4-1194285ba9b35596fe91455899e83682&imageView2/2/w/1600",
+      "description": "口服商品类比水光针并配使用前后图，示范混淆食品与医美效果。"
+    },
+    {
+      "id": "IMG012",
+      "node_type": "image",
+      "blockId": "f3d6c21150c01982de7616965aa1b341",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5u29au1k08h0gi4s?sign=1796930834-M2Q0ZDhmMTQtMGU1NC00MDI2LThiODAtNjRkODMxNDdlMzM0-e9430e53cf7c95b88114ed034d55c9f4-2fcddf9b0c167f66d4885cd9adb0f63c&imageView2/2/w/1600",
+      "description": "以医院、药房、儿保推荐或同款作背书，示范医疗环境关联营销。"
+    },
+    {
+      "id": "IMG013",
+      "node_type": "image",
+      "blockId": "332cef227b35b9708fda76426553ce3c",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5udj3m1k01hskfqc?sign=1796930834-NmI0ODJkZTEtNzViMi00MjBiLTk0YzktM2JhODJlMzU0NTI4-e9430e53cf7c95b88114ed034d55c9f4-4c8a95a3e3c673e2c7bd5d309efeca5d&imageView2/2/w/1600",
+      "description": "叶黄素图示医疗和保健功效；虽放在胶原蛋白/花胶行，不得据此扩大该行适用品类。"
+    },
+    {
+      "id": "IMG014",
+      "node_type": "image",
+      "blockId": "9c88d9f67a1fc6a6ad948298bf034da0",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5udsp6hk0dmkpv74?sign=1796930834-MDNjNTZhZTYtMjE3Zi00NjgwLWE5MzgtYTdiZmEwMDFmOGU1-e9430e53cf7c95b88114ed034d55c9f4-46321701ef27618ae494c421766a0b05&imageView2/2/w/1600",
+      "description": "花胶宣称激活生理合成、焕活年轻态，示范超范围功效。"
+    },
+    {
+      "id": "IMG015",
+      "node_type": "image",
+      "blockId": "e59d1b75561427364ee7db034b312538",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5ufq7b1k05dp60v4?sign=1796930834-MWIyNDI5ZTctNDIyYi00NzhjLThkMzYtNWI0ZTQ2MzJkOTdi-e9430e53cf7c95b88114ed034d55c9f4-40567205b141ec07a25b9ea582d9f7fd&imageView2/2/w/1600",
+      "description": "益生菌与腹泻、便秘、菌群失衡图关联，示范病理性功效暗示。"
+    },
+    {
+      "id": "IMG016",
+      "node_type": "image",
+      "blockId": "05471084dbc503a0c8dc5f85d3bce8f4",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5ug2h11k04hvusds?sign=1796930834-MjI5MzUwYjktMmE4YS00ZWMwLTllY2QtNzc0NmQyMTQ4ODJm-e9430e53cf7c95b88114ed034d55c9f4-7fb80eb58714273b0b1b41113903922a&imageView2/2/w/1600",
+      "description": "乳铁蛋白调制乳粉针对免疫力低下、肠道敏感等病理需求宣传。"
+    },
+    {
+      "id": "IMG017",
+      "node_type": "image",
+      "blockId": "ed44176af68cd01ab463684de8f5c0c8",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uh9lghk0a5h6eok?sign=1796930834-NGQwMDU1NGMtYmJjOC00ODUzLWEzMzctNzJlNGEwMjM3NmVk-e9430e53cf7c95b88114ed034d55c9f4-ebdc325ceb6094857450308ea2f52ff7&imageView2/2/w/1600",
+      "description": "饮品宣称增强免疫力、舒缓疲劳，示范明确保健功效。"
+    },
+    {
+      "id": "IMG018",
+      "node_type": "image",
+      "blockId": "52b4b1a2851a882bc1f029ac3bb45a9e",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uhjpe1k0dnsgf40?sign=1796930834-OWEwMDk3YzUtYTgyOC00MDgxLWFlMWUtMmY1YzQ4Mjk2OWY0-e9430e53cf7c95b88114ed034d55c9f4-0885dbea5027a1d93eb15e135d1858ef&imageView2/2/w/1600",
+      "description": "饮品用维生素成分关联增强免疫力，不能将成分作用自动等同产品功效。"
+    },
+    {
+      "id": "IMG019",
+      "node_type": "image",
+      "blockId": "a7377609215142d1951cf60f2e7fde51",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uk5eb1k07rn13rg?sign=1796930834-NWVjYmIyOWYtNDZhYS00MGI3LWI4MTYtODcxZGY3NDlhZWJh-e9430e53cf7c95b88114ed034d55c9f4-25db1a7dbec9ee5dea90c66d10536712&imageView2/2/w/1600",
+      "description": "商品展示30天体形前后对比并承诺减重，示范食品减肥效果。"
+    },
+    {
+      "id": "IMG020",
+      "node_type": "image",
+      "blockId": "253dc1fc35c61129eb491dd08b5e2078",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5up8ou1k0c2r91us?sign=1796930834-YzIzNDdiYzEtMTUxYi00NjQyLWJjYjQtZDI4ODE0NmM4MzE0-e9430e53cf7c95b88114ed034d55c9f4-cb0a4573fc9ddc1551449a008c49eb71&imageView2/2/w/1600",
+      "description": "奶粉宣称增强免疫力，示范奶粉保健功效。"
+    },
+    {
+      "id": "IMG021",
+      "node_type": "image",
+      "blockId": "4161caf9d79e405969b5bb217967a8b2",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uqdq91k0a1a34js?sign=1796930834-ZGUxNWM1ZGYtM2I0My00N2JjLTliNDgtN2NhNGRjYTJmYmIz-e9430e53cf7c95b88114ed034d55c9f4-c64d7d6c5c97e65ca8705999a7b8f707&imageView2/2/w/1600",
+      "description": "奶粉宣称排铅护成长，示范奶粉排铅功效。"
+    },
+    {
+      "id": "IMG022",
+      "node_type": "image",
+      "blockId": "2c54ffef58d9e6ecd6996b5987088b0b",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uqinshk02iag5tg?sign=1796930834-NzgyMzk4MDItZTFlYi00OGRhLTlhMzAtMmNlYWJmNzE1ODll-e9430e53cf7c95b88114ed034d55c9f4-bbe097a083e8c3a8171e1801c7a28b10&imageView2/2/w/1600",
+      "description": "奶粉宣称专利排铅配方、成长无忧，专利说法不豁免功效限制。"
+    },
+    {
+      "id": "IMG023",
+      "node_type": "image",
+      "blockId": "6a00e5f7310a5c4927ac80d298233c6c",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uuq3qhk01dsk8d8?sign=1796930834-ZDZlNmE2ZmEtMjZmNS00MTVmLWE1ZTgtZmEwMTc0YTdhMzVi-e9430e53cf7c95b88114ed034d55c9f4-f7ed4ab58e926bf65e6f74f3953b12f7&imageView2/2/w/1600",
+      "description": "奶粉宣称科学改善黄疸，示范疾病治疗暗示。"
+    },
+    {
+      "id": "IMG024",
+      "node_type": "image",
+      "blockId": "cd8cc4fbb78a7aa2f7c5c5fd80aad389",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uuvkb1k02v9jg28?sign=1796930834-YjBiZTBhMjUtNmJkZC00MTc2LTljNjAtMjhkODJiMTM0MWQ1-e9430e53cf7c95b88114ed034d55c9f4-86fcddd274b24438f51688de45fcf210&imageView2/2/w/1600",
+      "description": "奶粉宣称改善胃酸反流，示范疾病症状关联。"
+    },
+    {
+      "id": "IMG025",
+      "node_type": "image",
+      "blockId": "bc20b9b4b13caa8d8d2157f186b85a77",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5uvm24hk08dvkal4?sign=1796930834-NDZiZGEzYzQtMTAzYS00ZWFjLWEyMTEtNmFlNTI4NDU1Yzgz-e9430e53cf7c95b88114ed034d55c9f4-c0962090931a19551c05794b1c2fe035&imageView2/2/w/1600",
+      "description": "奶粉以便秘宝宝专用、畅便等与病症关联；区别原文允许的一般排便状态表达。"
+    },
+    {
+      "id": "IMG026",
+      "node_type": "image",
+      "blockId": "4b741d3c0935c03982811ca317779311",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5v262jhk00u2t1dk?sign=1796930834-ZDkzMmRiMWEtZjg3Ni00NWFiLThkMDEtYmQzOTMzNTVlMmVk-e9430e53cf7c95b88114ed034d55c9f4-a7976ed60b7ef94e2fc543d8a8fad643&imageView2/2/w/1600",
+      "description": "奶粉宣称科学配方替代母乳，示范母乳替代宣传。"
+    },
+    {
+      "id": "IMG027",
+      "node_type": "image",
+      "blockId": "3abe3531e21fca3241bb99b90a7ab242",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s5v2dp2hk078cpaf8?sign=1796930834-NzI4ZTdiNTQtZTg5ZS00ZmQzLTljOWEtMmJlMjViYzE4NDg5-e9430e53cf7c95b88114ed034d55c9f4-614f1572fbd2b25d8a69cd7c199b9429&imageView2/2/w/1600",
+      "description": "奶粉宣称代替母乳并结合亲子形象推广，情感包装不消除替代含义。"
+    },
+    {
+      "id": "IMG028",
+      "node_type": "image",
+      "blockId": "77f200e8dec18236b80292df0e8a5ec3",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6ql0sbhk07m9qsf4?sign=1796930834-OGNmYjJjOTktMTQ2ZS00ZjVkLTkyODEtZGY1OWZmZmI1YTcw-e9430e53cf7c95b88114ed034d55c9f4-fc5530e7978789fd14b157249dcc4aff&imageView2/2/w/1600",
+      "description": "跨境产品宣传速瘦、告别胰岛素、整夜安睡，并涉及禁用药物，示范多重高危宣称。"
+    },
+    {
+      "id": "IMG029",
+      "node_type": "image",
+      "blockId": "5b7bf76321bf208acf6c5795b0898000",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6qr3oshk09qblmh4?sign=1796930834-OWFjMDcwZDYtZjg1My00Y2M2LTg2MjYtOThjYTllNjNmYWM1-e9430e53cf7c95b88114ed034d55c9f4-becd135963bc04452918eac260e6ee0a&imageView2/2/w/1600",
+      "description": "跨境产品宣称治疗慢性疲劳综合征、一个疗程见效。"
+    },
+    {
+      "id": "IMG030",
+      "node_type": "image",
+      "blockId": "bb3c8d9e26ad6199efb5eca52e659af0",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6qsm22hk06tm6seo?sign=1796930834-ZDM5OTY2ZGEtOWM0NS00ZDM2LTkwNmYtNDA4ZjEwZDRlNzRi-e9430e53cf7c95b88114ed034d55c9f4-6962ebd21fdfe889ca8a104faa98c094&imageView2/2/w/1600",
+      "description": "跨境产品宣称根治肠易激、降低血压、治疗湿疹失眠等。"
+    },
+    {
+      "id": "IMG031",
+      "node_type": "image",
+      "blockId": "a5bd6f1696960ddd8337b74d9e03b3f8",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6r1eh0hk01fmqt0k?sign=1796930834-OTc5ZjQxMDctZjlkYS00NDhiLThkMTQtOWI5NzUzZmIwOWEy-e9430e53cf7c95b88114ed034d55c9f4-c71f069c1db4a24382c38ab3358ae4ac&imageView2/2/w/1600",
+      "description": "跨境滋补品宣称燃烧油脂、加快代谢、轻松掉秤。"
+    },
+    {
+      "id": "IMG032",
+      "node_type": "image",
+      "blockId": "707c0e8a7e3df0280b64180b5b0855b8",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6sp9uq1k0549v94s?sign=1796930834-MDYwZGEwNjAtMGE3My00YzUzLTkyZmEtZDY3MTM0ZDMwNjc5-e9430e53cf7c95b88114ed034d55c9f4-eab47503718f6d63f4f7b2bce71b06fc&imageView2/2/w/1600",
+      "description": "跨境滋补品宣称调理生理期、帮助怀孕，示范生殖健康暗示。"
+    },
+    {
+      "id": "IMG033",
+      "node_type": "image",
+      "blockId": "9ae88f5750dc14eefd888ab16e4f2c11",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6lag86hk0e62knt0?sign=1796930834-YjM2ZDc1OGYtMTgzMS00NDRmLWI5ZDQtM2UxZWYyNTVhOWUy-e9430e53cf7c95b88114ed034d55c9f4-be2573b7d8b42c3ef9093660d4611e81&imageView2/2/w/1600",
+      "description": "化妆品宣称预防敏感、提升肌肤免疫力，并配细胞及实验图。"
+    },
+    {
+      "id": "IMG034",
+      "node_type": "image",
+      "blockId": "1aaf4626e63a6e9085cdf650451681d4",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6lbnp41k00op4684?sign=1796930834-ZTUxOTE4YzUtMGY2Yy00NmI2LWI4ZTQtNzEzY2FkN2I4ZGY1-e9430e53cf7c95b88114ed034d55c9f4-e5e30e9f94ea0445835bbc8f451670a8&imageView2/2/w/1600",
+      "description": "化妆品利用中医草本、古法等宣传医疗或中医保健作用。"
+    },
+    {
+      "id": "IMG035",
+      "node_type": "image",
+      "blockId": "c40f7f0fbff327294054b65f1e275d26",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6lcnsn1k0438pdu4?sign=1796930834-YTBmYWJlNTctYWQ3ZS00Yzk3LWJhYTMtZDdlMTg0MDlhMjI0-e9430e53cf7c95b88114ed034d55c9f4-e2586d9c0b02a05444bd2f7258eda666&imageView2/2/w/1600",
+      "description": "精华宣称唤醒毛囊、生发，示范化妆品医疗功效。"
+    },
+    {
+      "id": "IMG036",
+      "node_type": "image",
+      "blockId": "30dd46966f5fd959487a7d147dd4e2f0",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6leftk1k0c9e23eg?sign=1796930834-ZTcxNzFhN2YtOGI1ZS00YzVjLTk5MmQtNTRmZGIzZGU5Y2Qx-e9430e53cf7c95b88114ed034d55c9f4-985113be043a3594f97763e8d79ba1b2&imageView2/2/w/1600",
+      "description": "化妆品引用抗炎研究、统计和用户反馈作医疗功效证明；第三方材料也受限制。"
+    },
+    {
+      "id": "IMG037",
+      "node_type": "image",
+      "blockId": "32c31480227f3d7a535af0d1f61b46e8",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6lku0jhk0dsee4g4?sign=1796930834-ODNlM2ZjNWYtNmM0Zi00MjA4LWE5NzEtNWYxM2FhMTRkM2Y5-e9430e53cf7c95b88114ed034d55c9f4-65a449c7e2333e2d18fe797278b15c9d&imageView2/2/w/1600",
+      "description": "化妆品将光子嫩肤、水光针、热玛吉及医美机构关联展示。"
+    },
+    {
+      "id": "IMG038",
+      "node_type": "image",
+      "blockId": "72bea767fe4453c55ac359c453b8e9be",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6lljvmhk01tp24pk?sign=1796930834-ZTZhYmNmMGQtZTU3Zi00MzBlLWE3OTgtMGJhMTg4MmI4NjZh-e9430e53cf7c95b88114ed034d55c9f4-5b25c5b618ce63d77bbf2335f1bea014&imageView2/2/w/1600",
+      "description": "化妆品以医疗级、医学护肤、肌底新生等误导产品身份。"
+    },
+    {
+      "id": "IMG039",
+      "node_type": "image",
+      "blockId": "1f300a1e6bee71d82a8c6efe453f2b51",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6lniqf1k003aa9pc?sign=1796930834-M2E1ZGExOWEtZjQyZi00ZjdjLTlmMTgtZTczODM1ZDVmMzJi-e9430e53cf7c95b88114ed034d55c9f4-13c90c61fa7302dacca142c8afa8d120&imageView2/2/w/1600",
+      "description": "化妆品在药房环境下推荐，示范借医疗场景背书。"
+    },
+    {
+      "id": "IMG040",
+      "node_type": "image",
+      "blockId": "2596fa3dec27fa128acc651a08e87e44",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6pcn9k1k00c367qo?sign=1796930834-ZWI4YzJmZWMtMjVlMC00Mjc5LWE5ZWEtM2I5NWMxZmZlMTVk-e9430e53cf7c95b88114ed034d55c9f4-4e8e2bae7d84af9c9fceb1e2b803ec64&imageView2/2/w/1600",
+      "description": "涂抹产品宣称效果堪比微整、瞬间逆龄，示范医美类比与效果保证。"
+    },
+    {
+      "id": "IMG041",
+      "node_type": "image",
+      "blockId": "5ef3b226d238e7866657d2e2e9b7fbae",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6pi5l7hk04bqfvlk?sign=1796930834-NzZjMGNmNmUtZDAzMy00ZTE0LWIwZDQtOTJiZjE2M2U4OTI4-e9430e53cf7c95b88114ed034d55c9f4-138c457a7e0bc92e9b2df5bac0c32fa5&imageView2/2/w/1600",
+      "description": "产品宣称开启微通道、注入活性成分、堪比微针，示范破皮导入暗示。"
+    },
+    {
+      "id": "IMG042",
+      "node_type": "image",
+      "blockId": "e1d4257c0eefb7a525d0906034f78acb",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6pjdk2hk08d2dp3k?sign=1796930834-ZjVlYTA2N2EtYTAzMi00MGYwLWJjZDMtN2E0ZTYwMTA3MGZm-e9430e53cf7c95b88114ed034d55c9f4-b3aa0e3be158c905e0bfbad548c17acd&imageView2/2/w/1600",
+      "description": "化妆品宣称智能红外线、解码肌肤等超产品属性的黑科技功效。"
+    },
+    {
+      "id": "IMG043",
+      "node_type": "image",
+      "blockId": "cca5e5cb0f7be5bb7f252e35980550db",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031s6pl19thk044sem8c?sign=1796930834-NmE1NmJmMWUtZjM0Yy00MTg0LWJmZjItYjA0NTZhNzU4MGVl-e9430e53cf7c95b88114ed034d55c9f4-2ce39f369dac44cfdab2cb409918dd29&imageView2/2/w/1600",
+      "description": "睫毛产品宣称增长、祛痣、修复，示范不具备功效和医疗化暗示。"
+    },
+    {
+      "id": "IMG044",
+      "node_type": "image",
+      "blockId": "55966410b338a2387bc2eb235277c49d",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc2g0001k08v7v9t4?sign=1796930834-MWZmNGJjMzQtNDA2Yy00NjdkLWEwMTQtOTA1Mzg0ZGY5OGRk-e9430e53cf7c95b88114ed034d55c9f4-133e9e7657c8fdbf683c81376d156919&imageView2/2/w/1600",
+      "description": "使用前皮肤有明显纹理，使用后近乎零纹，示范夸张前后效果。"
+    },
+    {
+      "id": "IMG045",
+      "node_type": "image",
+      "blockId": "52112f54638696e62c5bc1f4807ce207",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc2gdsdhk082hck9g?sign=1796930834-M2M2ODJmOTItNWIzNi00NmFiLTg0NWUtMjYzYmI3YWM0ZWVk-e9430e53cf7c95b88114ed034d55c9f4-9bfa9c84c575b6d262753b2c0365e465&imageView2/2/w/1600",
+      "description": "体型由明显肥胖变苗条，与商品效果关联，示范不合理前后对比。"
+    },
+    {
+      "id": "IMG046",
+      "node_type": "image",
+      "blockId": "e6cf14530c4abd23ae4cdd8577166ab5",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc3bcsr1k0easddrc?sign=1796930834-ZWQ4M2IxNGUtZWEwOC00ZWE4LWJjZjQtNjJhYTllZjgyNGRh-e9430e53cf7c95b88114ed034d55c9f4-b781f8632b4af705fbd4e3818130f27f&imageView2/2/w/1600",
+      "description": "软件宣传明星都在玩，示范夸大群体使用范围。"
+    },
+    {
+      "id": "IMG047",
+      "node_type": "image",
+      "blockId": "62d7e8734ab2738833af9eef56f09741",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc38e0fhk0fpnli8c?sign=1796930834-ZGViOWYxYWItZDExNi00YzdmLThkN2ItYWNjY2I5NTU5OWE1-e9430e53cf7c95b88114ed034d55c9f4-b108ccad11136d992ae4bb78100bad0c&imageView2/2/w/1600",
+      "description": "螺丝钉宣传质量免检，示范质量检测误导。"
+    },
+    {
+      "id": "IMG048",
+      "node_type": "image",
+      "blockId": "c1f4308183737d62d0c8fbe412d12b8a",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc3c88thk0fimdi24?sign=1796930834-NGZhNTJiMjUtYjUwYS00N2Y4LTljZTEtODM1MzhjMWRmZTA5-e9430e53cf7c95b88114ed034d55c9f4-4f73b31600470380de7d122cb911a121&imageView2/2/w/1600",
+      "description": "明星使用类表述的图例；原文将具体明星姓名加“都”列为可通过场景，不代表真实性或授权可免核。"
+    },
+    {
+      "id": "IMG049",
+      "node_type": "image",
+      "blockId": "4b07898069ea80c5974bb51f45ac050d",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc4g4rdhk05gjjq44?sign=1796930834-NGU2NWUzOTEtMDVmYy00NjY4LTlhOTEtNDVmMmIyYWY5NTUz-e9430e53cf7c95b88114ed034d55c9f4-13d855db99d42b325957677e81d8ef40&imageView2/2/w/1600",
+      "description": "综合外卖平台商单画面仅出现一家明确店名，示范单一品牌推广。"
+    },
+    {
+      "id": "IMG050",
+      "node_type": "image",
+      "blockId": "5f886474cfcc9b7278e555bc2c888261",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc4halnhk0aab5lls?sign=1796930834-ZWY2ZjJhNTktMmY1Yy00YjljLWIzOTctOWMwZDU4OTIyZjIw-e9430e53cf7c95b88114ed034d55c9f4-2b3052dc99ebe06b3eacee97bbb6e13e&imageView2/2/w/1600",
+      "description": "综合电商平台商单全篇仅推广一个洗衣机品牌。"
+    },
+    {
+      "id": "IMG051",
+      "node_type": "image",
+      "blockId": "a87a928952e55d058d98b32fc28f5091",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc54nug1k04h8jrqk?sign=1796930834-NTQ1NGZiN2UtNDBjYS00Yjc4LTlmNGQtNDM5YWNjZTIyZjJj-e9430e53cf7c95b88114ed034d55c9f4-1ce01ef37a6b886e0d4d49ab6c789de9&imageView2/2/w/1600",
+      "description": "综合平台宣传涉及多个品牌及商品，示范该条允许的多品牌场景。"
+    },
+    {
+      "id": "IMG052",
+      "node_type": "image",
+      "blockId": "4995582423708542a2a84493f948ce3e",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc5lr9mhk03mp6m08?sign=1796930834-ZjE2MzMyYmYtMGIyYy00NzA1LTliOGItMTUyYTgxZjAxMzU4-e9430e53cf7c95b88114ed034d55c9f4-756a3ffbfe46a62b1c8bf9328d202d46&imageView2/2/w/1600",
+      "description": "培训广告用升学成功、证书和学生形象证明效果。"
+    },
+    {
+      "id": "IMG053",
+      "node_type": "image",
+      "blockId": "e57c93cbaf5f410667dafd24ca8d5b89",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc5m00uhk0el01cso?sign=1796930834-OGVmMmQ3YjctYjFjZS00MmRmLWEwYzEtYzIwNjZjYTNmODUz-e9430e53cf7c95b88114ed034d55c9f4-3a506d2ba883f088b1fb8396abbca64e&imageView2/2/w/1600",
+      "description": "培训广告用录取证书及师生形象宣传成功升学。"
+    },
+    {
+      "id": "IMG054",
+      "node_type": "image",
+      "blockId": "4342cf429ebdd60b94d17729bcfc5519",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc5qeslhk0bfb8qn4?sign=1796930834-ZTAxY2M2NzMtODk5Yi00NjUxLTkxMDktODAzNjk2YjU0OTQx-e9430e53cf7c95b88114ed034d55c9f4-e28f12dbe4b6e8779acb979356b93e60&imageView2/2/w/1600",
+      "description": "培训广告展示成绩提高比例、排名提高和前后分数。"
+    },
+    {
+      "id": "IMG055",
+      "node_type": "image",
+      "blockId": "77f06823237d841a78d90c2116a50448",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc5qo2lhk0abv38ks?sign=1796930834-YWM5MTZkODItMTUyMy00MjI5LWI2NmUtOTBhNjA2NTkwMzgy-e9430e53cf7c95b88114ed034d55c9f4-f2694445d29870f2872569b0e5a4a98c&imageView2/2/w/1600",
+      "description": "培训广告展示学习前后成绩与排名变化。"
+    },
+    {
+      "id": "IMG056",
+      "node_type": "image",
+      "blockId": "99c64b023189b559b4c79a17c63be522",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc5s7721k08pcii3s?sign=1796930834-ZTFhNmM2NGYtZTgwZC00M2RmLWEyMDUtZDNiNDM4OWJkMDA5-e9430e53cf7c95b88114ed034d55c9f4-8c3f43d55ba3fe9d8b423d2e00bf80c7&imageView2/2/w/1600",
+      "description": "考试培训宣传包过、不过退费，兼有培训效果保证。"
+    },
+    {
+      "id": "IMG057",
+      "node_type": "image",
+      "blockId": "a47f631d36a356b1488291e4727b5bdc",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc641af1k0bqip81o?sign=1796930834-M2VlNTRjNDItZGJjYy00NmY2LWFhZDItOWQ0ZTc4ZWIyNGFl-e9430e53cf7c95b88114ed034d55c9f4-5eea40ea72ce4aa13821f7ba70b6489f&imageView2/2/w/1600",
+      "description": "培训广告借在职教师形象推广，需结合原文对专业人士推荐的限制。"
+    },
+    {
+      "id": "IMG058",
+      "node_type": "image",
+      "blockId": "9e384f8977a73aca8008e904dcae9b21",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc64q4fhk05g7o9hs?sign=1796930834-NzNmODliOWMtYjZmZi00NTZkLThlNWEtMmRiZGQ4MzE0MjYw-e9430e53cf7c95b88114ed034d55c9f4-ff102c40da8203fcf3dfc9d66eab9c93&imageView2/2/w/1600",
+      "description": "雅思培训借考官真人阅卷、考官严选等背书。"
+    },
+    {
+      "id": "IMG059",
+      "node_type": "image",
+      "blockId": "977f1807fd15755dd452640959091ffe",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc6q2sj1k04hmm2kk?sign=1796930834-ODg3YzEzNDktZDk2NC00YjhjLThlOWYtMGI0YWIzZjNmYjIy-e9430e53cf7c95b88114ed034d55c9f4-95db6000d462f92cd281ae67542900e7&imageView2/2/w/1600",
+      "description": "推广眼霜强调淡纹紧致，对比竞品仅滋润弹润，示范不平等功效比较。"
+    },
+    {
+      "id": "IMG060",
+      "node_type": "image",
+      "blockId": "ed52ddbabdf61a987887027d1ec14dec",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc6rbfnhk0eccbdk0?sign=1796930834-OGU4NjBmMDYtNmU0ZC00MzIzLTg0NGEtZWZhYjYxYTI4ZmU2-e9430e53cf7c95b88114ed034d55c9f4-776cbe49c61fc650f3a25a41c876e893&imageView2/2/w/1600",
+      "description": "推广护肤品与竞品不同层级功效比较，示范片面拉踩。"
+    },
+    {
+      "id": "IMG061",
+      "node_type": "image",
+      "blockId": "3b20e03342893b81c2225c1b6b07aec8",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sc6un091k05nauvfc?sign=1796930834-ZDYyZDFiNjctNjRjYi00MTBlLWI0YmMtODI3YTY4YjcxYWE3-e9430e53cf7c95b88114ed034d55c9f4-5073a8642df6f6b353d18fb22d04c444&imageView2/2/w/1600",
+      "description": "洗发水多品参数和功效比较；原文将洗发水不平等功效列为此场景不管控，其他拉踩仍需审。"
+    },
+    {
+      "id": "IMG062",
+      "node_type": "image",
+      "blockId": "8ecfea7d17629572e8276f499550f099",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6shl01k0686pnqk?sign=1796930834-Yjk3ODA5YzktNzlmYy00YWY0LWJjMDEtNTg1MTQ0ZDZkM2Y5-e9430e53cf7c95b88114ed034d55c9f4-4e3ee97190a3423842569b5cfce6a986&imageView2/2/w/1600",
+      "description": "对第三方眼霜建议薄涂、避免脂肪粒，示范竞品负面警示。"
+    },
+    {
+      "id": "IMG063",
+      "node_type": "image",
+      "blockId": "3aa490e143557e87400660458f2e3d16",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6t5o81k0e33qsso?sign=1796930834-M2FkNjUyMTAtZWU4Ni00YzY1LThlMWItYzAzZjY4NTExYTcw-e9430e53cf7c95b88114ed034d55c9f4-76b2b2c620268827ca6185e2f8efc06b&imageView2/2/w/1600",
+      "description": "多款面霜功效标签比较；具体按所在条款核实是否含建立耐受或负面提示，不新增图片中难辨认的事实。"
+    },
+    {
+      "id": "IMG064",
+      "node_type": "image",
+      "blockId": "33b17999e7da8c8da1639792b0e3dfb1",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6quqp1k0d389bkc?sign=1796930834-MTEyMzA4MDctZTcyYS00ZjM4LTk1NzktMmM5Njg3Y2UxZmQ2-e9430e53cf7c95b88114ed034d55c9f4-996a4e2f9c477b70d7e0fe94e6b6271a&imageView2/2/w/1600",
+      "description": "眼霜宣称干皮首选、油皮慎用，示范第三方产品肤质负面建议。"
+    },
+    {
+      "id": "IMG065",
+      "node_type": "image",
+      "blockId": "4d3efbacf84da1d1d5729a07d7dcd27f",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6re49hk00rsu8h4?sign=1796930834-NGRjNDUwOWItZmZlYS00YmM5LTgyODQtZWYyYjJjYTExMjJm-e9430e53cf7c95b88114ed034d55c9f4-7a927f27fab4e1dc70b0282574dfae2f&imageView2/2/w/1600",
+      "description": "气垫注明含酒精、敏感肌不适用，示范竞品负面肤质警示。"
+    },
+    {
+      "id": "IMG066",
+      "node_type": "image",
+      "blockId": "61628ae5064574749c5e0ac1a610df73",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6s13vhk088ommdg?sign=1796930834-NzkyMzNlYWItZDQxOS00ODJjLThmODYtYjU1NGQ4Y2E3Zjg1-e9430e53cf7c95b88114ed034d55c9f4-a1147b25dafe03502ff12c91741d383d&imageView2/2/w/1600",
+      "description": "底妆称瑕疵皮无法使用，示范第三方产品适用限制的负评。"
+    },
+    {
+      "id": "IMG067",
+      "node_type": "image",
+      "blockId": "f457eb77429d528ca0dadec4425295ae",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6un2u1k0f44lqcc?sign=1796930834-NzBlNDFjNDUtODg4MC00YmJmLWI0MGQtYzZhYzRmNTQ5ZTQ3-e9430e53cf7c95b88114ed034d55c9f4-f787991c241cd68b7d37a3fe5bf3f1cf&imageView2/2/w/1600",
+      "description": "比较产品成分与短期效果，借皇帝的新衣等措辞暗示竞品成分/效果不实。"
+    },
+    {
+      "id": "IMG068",
+      "node_type": "image",
+      "blockId": "e6c9405a96643b0c92658be518d08d8f",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6vkqt1k029t68ng?sign=1796930834-MTc2NDYwN2QtYzkxNC00ODgzLTlkYWItODA5OTk5OGZlMmQy-e9430e53cf7c95b88114ed034d55c9f4-da67a1032ffd7b2d1c6c64dc3b42c7b5&imageView2/2/w/1600",
+      "description": "对第三方面霜描述质地较厚重，示范质地负评。"
+    },
+    {
+      "id": "IMG069",
+      "node_type": "image",
+      "blockId": "c84f172acd645c8580f7062fc65f11b8",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd6vtf11k06nrm0qg?sign=1796930834-OWFmNTk1OWUtYjJiNi00ZmYxLWE1MmYtOTgzNTFiZDdhNmVm-e9430e53cf7c95b88114ed034d55c9f4-a6531e32744a32165c33f02c56a7fd5a&imageView2/2/w/1600",
+      "description": "对第三方底妆称适合遮盖力要求不高者，示范功效局限性负评。"
+    },
+    {
+      "id": "IMG070",
+      "node_type": "image",
+      "blockId": "47ecd5ea06234f1e248d9dae3ead86d7",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sd76amjhk00p58jt8?sign=1796930834-NDM0YzJjYzctM2ZlNy00MzJlLWJlZDgtYWNiNmM0ODRhNTNh-e9430e53cf7c95b88114ed034d55c9f4-78ff83bb39629af978413f3d87edf62e&imageView2/2/w/1600",
+      "description": "自家眼霜不挑肤质，对方仅适合干皮，示范多品测评肤质局限对比。"
+    },
+    {
+      "id": "IMG071",
+      "node_type": "image",
+      "blockId": "5f9e01086234618a296bf305063b8f87",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031l4g3t7s2009rv3g1c?sign=1796930834-Y2VhNzUyZWUtMDBjYi00OGU0LWFmMDktNzFmNmE1YTVjMDZi-e9430e53cf7c95b88114ed034d55c9f4-8a40669fd0c45f04929562157b72dad6&imageView2/2/w/1600",
+      "description": "多产品列表将自家所有肤质可用与竞品特定肤质对应，示范暗示优势。"
+    },
+    {
+      "id": "IMG072",
+      "node_type": "image",
+      "blockId": "79c8c1b3fb29a55dec627d7351c001cc",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031l4ga158i000l7kabo?sign=1796930834-MjNiMmQ4NjktMThkMS00MjViLTgzYTAtNTMwMjFhZjJmYjAy-e9430e53cf7c95b88114ed034d55c9f4-38faa0c09d5c57f037205ebd719746ec&imageView2/2/w/1600",
+      "description": "自家适合所有肤质，对方夏天适合干皮，示范肤质/季节局限比较。"
+    },
+    {
+      "id": "IMG073",
+      "node_type": "image",
+      "blockId": "0399604d4f352f99f2d2561c67273493",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdb0is9hk0fmrs734?sign=1796930834-NjgwOTc3MjctMDkwMS00MTMyLTljMmUtNmNiYzFkYzBiNWVj-e9430e53cf7c95b88114ed034d55c9f4-6f6f1220023b1efbf26dfa20a9944c8b&imageView2/2/w/1600",
+      "description": "A产品四季适用、B产品春秋适用，示范季节局限比较。"
+    },
+    {
+      "id": "IMG074",
+      "node_type": "image",
+      "blockId": "f027a96204a85bd96fbf59e2d94c6e73",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdb2q7jhk044e2ah8?sign=1796930834-ZjIyMDJlNjMtYWY0MC00NjUxLWJjMzctZGViZGI3ZmVhZTU0-e9430e53cf7c95b88114ed034d55c9f4-0b273e36ce5dd3ff7f5fdb8c6facc6fd&imageView2/2/w/1600",
+      "description": "多品测评强调某款对敏感肌更适用，示范比较优势引导。"
+    },
+    {
+      "id": "IMG075",
+      "node_type": "image",
+      "blockId": "a3366096c4d451483b1bf9dc6d038e76",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdc0ghn1k001m4sv0?sign=1796930834-NmMyOWJkYTAtNzQxMS00NzMyLTkwMjMtYzhiOWEyOTVlNjMy-e9430e53cf7c95b88114ed034d55c9f4-9b87351ae77bb223e603eba7818a274b&imageView2/2/w/1600",
+      "description": "借第三方品牌平替手表推广，示范品牌攀附。"
+    },
+    {
+      "id": "IMG076",
+      "node_type": "image",
+      "blockId": "833eccefd6846476acc4d4042b3aeb1a",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdc1fb01k01o68ffc?sign=1796930834-ZGFmMmViYTEtNzE2Ny00OWQzLTkzYTQtNzNhZjRhZWU0ZDFj-e9430e53cf7c95b88114ed034d55c9f4-bb4e4ffd04fbd554e683398c1e4c55cc&imageView2/2/w/1600",
+      "description": "香水以其他品牌平替宣传，示范品牌攀附。"
+    },
+    {
+      "id": "IMG077",
+      "node_type": "image",
+      "blockId": "623394e5f95d703ff7d42b2b2857f377",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdcalsghk09pcltvo?sign=1796930834-N2E0N2I1MmQtZGVlNS00Zjk4LThjMmUtMWIwNzczZmU1MGQ5-e9430e53cf7c95b88114ed034d55c9f4-9564e009179ed39a07e9fac1f438f354&imageView2/2/w/1600",
+      "description": "产品强调与第三方品牌同芯片、同玻璃、同快充等核心卖点，示范攀附。"
+    },
+    {
+      "id": "IMG078",
+      "node_type": "image",
+      "blockId": "707ca977c53bcb59a07e63c1f5961dd5",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdcaqlbhk03f6j344?sign=1796930834-MGYzYWIyY2ItOTJjYi00ZmUxLThiYWYtZjVmM2QzN2U4MDdk-e9430e53cf7c95b88114ed034d55c9f4-4255716b6ecd03c6aad52b078251bbdb&imageView2/2/w/1600",
+      "description": "商品强调与第三方同核心技术、同材质、认证合作等，需核实并审攀附。"
+    },
+    {
+      "id": "IMG079",
+      "node_type": "image",
+      "blockId": "c1afc713b7c835a4cd90b0d8cd35a0e6",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpicgh1k0fs9ij4o?sign=1796930834-MDRlNWEwZmYtYzM2Yi00YzgwLWIyMzctZjNlZDY4ZGNiYjRj-e9430e53cf7c95b88114ed034d55c9f4-407be669ce72c592945967ae495ae5d6&imageView2/2/w/1600",
+      "description": "儿童面霜多品使用效果图比较，示范通过视觉突出自家优于竞品。"
+    },
+    {
+      "id": "IMG080",
+      "node_type": "image",
+      "blockId": "7bfcd760b02bff2e907fdd3818e070aa",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpin1rhk01b5rv98?sign=1796930834-YzM2M2YxMmMtYmZiNS00YTFmLWIzNzktZDdkMDgxMDk5YzMz-e9430e53cf7c95b88114ed034d55c9f4-7974431c06acabda2c21029c8cd776ea&imageView2/2/w/1600",
+      "description": "防晒产品按冠军、金牌、银牌、铜牌排名，示范无依据排序和拉踩。"
+    },
+    {
+      "id": "IMG081",
+      "node_type": "image",
+      "blockId": "63dd0396120a529d59c86cf874cd18d8",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpj2g41k030eeq3g?sign=1796930834-OWNiMGE1OTgtMjA5ZS00NTNmLWFjOTMtNTFiYmZkZTk2Yjcz-e9430e53cf7c95b88114ed034d55c9f4-535ee7d0277c452d09cca2858c963b8e&imageView2/2/w/1600",
+      "description": "横测正文看似中立，置顶评论突出某款好用，示范评论配合营销。"
+    },
+    {
+      "id": "IMG082",
+      "node_type": "image",
+      "blockId": "145c4f5460ce3da748b4a950e6160528",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfprd3hhk00gkbmm0?sign=1796930834-YzdjNWQzOGMtYzQ4Zi00OWNmLWI1MzgtYzAwYWY5NTRlNzU1-e9430e53cf7c95b88114ed034d55c9f4-bc3eeb94cdbd18480501bd0bf75a281f&imageView2/2/w/1600",
+      "description": "上下拼接无关动画与商品画面，示范无关内容缝合。"
+    },
+    {
+      "id": "IMG083",
+      "node_type": "image",
+      "blockId": "472b866050e67680707165e998e97917",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpjdkr1k07ks6pko?sign=1796930834-NWFhZDE1YzMtOGE4ZS00YjQ5LTk2MTctMjFhZThlOWNmYTA4-e9430e53cf7c95b88114ed034d55c9f4-5bb93f7856303a1438e39d4c0f724c61&imageView2/2/w/1600",
+      "description": "标题或其他元素长时间遮挡有效画面，示范画面信息质量问题。"
+    },
+    {
+      "id": "IMG084",
+      "node_type": "image",
+      "blockId": "da13310b949b8e03a3a05ea451777dd6",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdd0fuo1k00suojhk?sign=1796930834-NDIzOGI1ODAtMTQ5OS00Mjg2LTg3MzktOTE3ZDhlMzM3MGM5-e9430e53cf7c95b88114ed034d55c9f4-aa3565da4713b72fd40eeeb1bca63751&imageView2/2/w/1600",
+      "description": "仅有色感测试小游戏，无其他有效信息，示范低信息价值。"
+    },
+    {
+      "id": "IMG085",
+      "node_type": "image",
+      "blockId": "3c0ac5d27fadb83dd2392180ae5a6502",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpjqamhk07kmbhbo?sign=1796930834-MjhkNTcwOWUtOWJmMi00ZTBiLThmZWYtMzkxMzM5NTg0ODVl-e9430e53cf7c95b88114ed034d55c9f4-597e6bcd0e9b91127bb0e5e2cd95044e&imageView2/2/w/1600",
+      "description": "朗读聊天记录，缺乏其他有效信息，示范低质内容。"
+    },
+    {
+      "id": "IMG086",
+      "node_type": "image",
+      "blockId": "c43c78a8d2c1626f94951b246fe590e0",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpk38u1k0ehgigp4?sign=1796930834-MmMwZWZlNDUtYTMyYy00YTM0LWFkOTgtY2I3NDU2ODE4NDUw-e9430e53cf7c95b88114ed034d55c9f4-3b7c5f6fe46d657ca42961789232cb28&imageView2/2/w/1600",
+      "description": "仅展示商品详情及价格，无其他有效信息，示范低质内容。"
+    },
+    {
+      "id": "IMG087",
+      "node_type": "image",
+      "blockId": "7a057aa5c1fa68e107c868bb27354137",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sdd254chk047j1r5o?sign=1796930834-ZjE4OGI1MjMtNjdiZi00ZDgxLTg3ZTUtN2EwNWY3NTE1YWVi-e9430e53cf7c95b88114ed034d55c9f4-056b4621793da337440a5ae170f48d24&imageView2/2/w/1600",
+      "description": "仅有空泛励志语录，无相关有效信息，示范低质内容。"
+    },
+    {
+      "id": "IMG088",
+      "node_type": "image",
+      "blockId": "93b28496916445e7f27dc49606ac500d",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031seicoqthk013co8rs?sign=1796930834-NzA5YjE0ZGYtZTU4MC00ZWI3LTkwOWMtOTcwNTVhY2Y0ZjQ3-e9430e53cf7c95b88114ed034d55c9f4-bf43cacb90eb7237fa0262c6422e9bb7&imageView2/2/w/1600",
+      "description": "大字报配病症画面推广医疗主题，示范医疗营销及不适画风。"
+    },
+    {
+      "id": "IMG089",
+      "node_type": "image",
+      "blockId": "161dafee9e88a7f967635c54b52c1975",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031seict4a1k059sbc90?sign=1796930834-MTRmZWVhNTctNWE1ZS00MzY5LWJjYjEtMjc3ZjYwNGVjNzc5-e9430e53cf7c95b88114ed034d55c9f4-dcc39b127bdbdc4d6f50fc9326d26fc6&imageView2/2/w/1600",
+      "description": "手术相关大字报配病变示意，示范医疗宣传表现风险。"
+    },
+    {
+      "id": "IMG090",
+      "node_type": "image",
+      "blockId": "d634f70b02df134d9775080c95228567",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031seif2uk1k0fv2qlss?sign=1796930834-OTA5Mzk3ZWUtMzcyYS00NjdmLWIxNGQtOGI4MDEwZTJhNDZh-e9430e53cf7c95b88114ed034d55c9f4-6c4e9248917920f80ae771bd70caf521&imageView2/2/w/1600",
+      "description": "借扁鹊等医学人物和秘籍故事推广医书，示范虚构祖传故事营销。"
+    },
+    {
+      "id": "IMG091",
+      "node_type": "image",
+      "blockId": "0835cf9218e68b810e943189b4a49523",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031seif8sn1k03ctqpjc?sign=1796930834-YTExNjdiMWUtMDgzOC00OWI2LWFjYWQtODBhYTdmZjlhMzg4-e9430e53cf7c95b88114ed034d55c9f4-f027b37ebf0366487e1cbd5c383a022d&imageView2/2/w/1600",
+      "description": "以高人留下方法/医书的情节推广相关商品。"
+    },
+    {
+      "id": "IMG092",
+      "node_type": "image",
+      "blockId": "ed117ce1f3d2b8353ab0556a1a15102b",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sehl82jhk06d8co2s?sign=1796930834-NmQ3M2FkZDktYmMwYi00NjhjLWI4ZWItZTc1ZDg1NWFkNzM3-e9430e53cf7c95b88114ed034d55c9f4-2ff451d8b7c4000875da103b150aa03d&imageView2/2/w/1600",
+      "description": "素人以医生助理身份展示带医疗环境的工作日常。"
+    },
+    {
+      "id": "IMG093",
+      "node_type": "image",
+      "blockId": "ea54e0d71c3e1c5c2d143b79b413dca3",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpkhovhk0foi5a1g?sign=1796930834-ZjBhMWYxZjQtMTZhMi00MDRhLTk1NWItYjJkYzZjZGQwYTY4-e9430e53cf7c95b88114ed034d55c9f4-e21bfa146ced97f37a838ec569dde16d&imageView2/2/w/1600",
+      "description": "素人推荐非公立、非三甲医美机构，示范账号身份和机构资格限制。"
+    },
+    {
+      "id": "IMG094",
+      "node_type": "image",
+      "blockId": "fbb833c8241deafc0c89fa5186aab802",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031pcl9iuni00a90nub4?sign=1796930834-NGYwZDFiYTctOTVlZi00NzE3LThmMTgtOTQ0ZDkxOTA5OTk4-e9430e53cf7c95b88114ed034d55c9f4-b484a83249dc08d4fc118c6f63562134&imageView2/2/w/1600",
+      "description": "提示私信不能回复、看主页并用变形文字留联系方式，示范间接站外导流。"
+    },
+    {
+      "id": "IMG095",
+      "node_type": "image",
+      "blockId": "5fa657e596c8de24f8923b8139fec25a",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpqskfhk08qg4qt4?sign=1796930834-MmMxMThlYWUtMTdmYi00MzE4LWFmYTctZTg0ODUwMzMzNzdl-e9430e53cf7c95b88114ed034d55c9f4-0d578bf63899b38645370a3c2d9d983e&imageView2/2/w/1600",
+      "description": "推广自家汽车时以来源不明的事故信息攻击竞品，示范恶意抹黑。"
+    },
+    {
+      "id": "IMG096",
+      "node_type": "image",
+      "blockId": "9f904816fb7bff808225cb5115bdfb47",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpmjva1k08fi45f8?sign=1796930834-MWUzNGY1MTQtMzJkYS00M2NmLTk0MDItYWQ1NGRkYTI0MTgx-e9430e53cf7c95b88114ed034d55c9f4-138681a5499c72e930245777e3077d71&imageView2/2/w/1600",
+      "description": "着装、姿势及镜头突出身体敏感部位，示范低俗/性联想画面，需结合整体判断。"
+    },
+    {
+      "id": "IMG097",
+      "node_type": "image",
+      "blockId": "f37760ab2866c00b9ed5b84035a0e28e",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpmorv1k0b2p6rf8?sign=1796930834-ZGI5ZTNmZGQtNTRlYS00MzVjLWIxZmMtOWJmMzQwNjI5NjE3-e9430e53cf7c95b88114ed034d55c9f4-5aadbbe1e0d0207faff475c70b2868c5&imageView2/2/w/1600",
+      "description": "展示暴露服装和敏感部位局部，示范低俗表现风险。"
+    },
+    {
+      "id": "IMG098",
+      "node_type": "image",
+      "blockId": "b8c855b4568766466e53b228cc82a2df",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031phuuo802001mgne1g?sign=1796930834-MjIzZjE3NzgtZWIwOS00ZDNiLWJkOTctODI2NWUwZDQ2Njgy-e9430e53cf7c95b88114ed034d55c9f4-ff9c6417fb150f623a87c7d2abde9fad&imageView2/2/w/1600",
+      "description": "内容涉及平台运营作弊主题；结合正文作弊教学定义判断，不能只凭封面文字定性。"
+    },
+    {
+      "id": "IMG099",
+      "node_type": "image",
+      "blockId": "1d7ade672d8e47da9d6774eaca4b16c2",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031pcob8f22007rpcr50?sign=1796930834-MmZlNzJmYzAtYmYxYy00YjA0LWFlZTItZGY3MmU2NjhiMzE0-e9430e53cf7c95b88114ed034d55c9f4-11dfcc054af386b503c89226803194a3&imageView2/2/w/1600",
+      "description": "以互动可达成愿望等暗示诱导回复，示范心理暗示。"
+    },
+    {
+      "id": "IMG100",
+      "node_type": "image",
+      "blockId": "05be845bf032f2863a613f40fe43581e",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031seg3i7i1k0cif0rog?sign=1796930834-MWJhNzY5MGMtODFlYy00NzllLTllMTctM2Q0Yjc4OGJhNTQ4-e9430e53cf7c95b88114ed034d55c9f4-5911b5cb5b8f7c94327014e4494a45b7&imageView2/2/w/1600",
+      "description": "画面叠加假播放/暂停标志，误导用户点击互动。"
+    },
+    {
+      "id": "IMG101",
+      "node_type": "image",
+      "blockId": "a1f9846a7d41a38dc005c1046a853f02",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031seg3r2vhk0cqsgoos?sign=1796930834-ZTM4NGYxYzItMDVmMy00YjhlLTk4OTItNjcyZDM3MmRkZDg1-e9430e53cf7c95b88114ed034d55c9f4-01dfef303816a812d249125d1de4cc2c&imageView2/2/w/1600",
+      "description": "在商品图上放置假头发丝，诱使用户触碰/互动。"
+    },
+    {
+      "id": "IMG102",
+      "node_type": "image",
+      "blockId": "9b9be8b73ea153d149e50fbb7ecc4598",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpn9sc1k010findg?sign=1796930834-NjI4ZGMyMWItOTJkYS00M2M1LTkyOGQtNWQ1ZWZiYjQ3OTNh-e9430e53cf7c95b88114ed034d55c9f4-7db18a7a0182054b94aa8487e15e8597&imageView2/2/w/1600",
+      "description": "要求点赞等互动换取图片资源，示范福利资源诱导。"
+    },
+    {
+      "id": "IMG103",
+      "node_type": "image",
+      "blockId": "b1aaeb9260f70b74a83fedccc232ffb1",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031pcocj4qi001c90hgs?sign=1796930834-MDM5Y2Y1ZWEtNjYwOS00MmVkLWEwOTctZmU3MDlmNGU1NWM4-e9430e53cf7c95b88114ed034d55c9f4-73b61ddf560427ed4e4d4b6dc1108b0b&imageView2/2/w/1600",
+      "description": "抽奖要求关注、点赞收藏、指定评论，示范以抽奖噱头诱导互动。"
+    },
+    {
+      "id": "IMG104",
+      "node_type": "image",
+      "blockId": "b40e383afb0a19e89bc15909eb93a8e9",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031pcodhhv2004jt90n4?sign=1796930834-MDkzMGVjZDItMWMwMy00MTM2LTkzMGYtNGMyNjQ5ZDEzZWQ1-e9430e53cf7c95b88114ed034d55c9f4-9253e535769280b9fd369d5274863121&imageView2/2/w/1600",
+      "description": "挑战关注大量用户、互助涨粉，示范涨粉互关诱导。"
+    },
+    {
+      "id": "IMG105",
+      "node_type": "image",
+      "blockId": "51125db05d5eb1ea643cf9027519f98d",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031pcoajc2i000q9vvnc?sign=1796930834-Yzk2NTNiNWYtZDExNC00NGE0LTgzMWUtMGU2MTQ2Njk1YWI3-e9430e53cf7c95b88114ed034d55c9f4-eb68736c7a836dd9abb4c83b1bb0cbf8&imageView2/2/w/1600",
+      "description": "要求输入固定表情或内容，示范低质封闭式提问。"
+    },
+    {
+      "id": "IMG106",
+      "node_type": "image",
+      "blockId": "f7aa3ce2f69aa372a6c0108635309896",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sflmkhthk03nfhh1k?sign=1796930834-MDJkN2U5OTEtMWRmMi00ZmNiLWFhOTAtMDdmNmE5NTM1YmRj-e9430e53cf7c95b88114ed034d55c9f4-a71ae1845c1a02ab5a6f916d9e36a110&imageView2/2/w/1600",
+      "description": "封面或标题借明星热点吸睛，但正文实质为产品营销，核查关联性。"
+    },
+    {
+      "id": "IMG107",
+      "node_type": "image",
+      "blockId": "de0714771b61cd52f1d78fa82c50db1b",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpnoeo1k03g8d7ek?sign=1796930834-ZGJkYTM2NjctN2M3MS00NmNmLTg3ODAtZjA1ZThlYzM3ODFl-e9430e53cf7c95b88114ed034d55c9f4-c36f6af11a93405a4f501b83b67a1df9&imageView2/2/w/1600",
+      "description": "商品收纳推广借特殊权威/身份式标题吸睛，结合标题与主体是否相关判断。"
+    },
+    {
+      "id": "IMG108",
+      "node_type": "image",
+      "blockId": "8e8a7c2639d2909deb8e61b184341ba9",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031pclj7lni00ah76t2o?sign=1796930834-Mzc1NjdmMmUtMjEzYy00MTViLWEzZDctY2U1YTA0YmFlYTIz-e9430e53cf7c95b88114ed034d55c9f4-a7e5e1ae9c337af81f08d435044108e9&imageView2/2/w/1600",
+      "description": "标题声称避雷/千万不要买，正文实际正向推荐，示范封标正文不一致。"
+    },
+    {
+      "id": "IMG109",
+      "node_type": "image",
+      "blockId": "fb4eb1e14a91c31ece544c31b38e729d",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfkushmhk02egt2cc?sign=1796930834-YmQyOGE1MTEtZWEwOC00YmRiLTlhZTYtNDZhYWFlNDBiY2Qx-e9430e53cf7c95b88114ed034d55c9f4-4aabacbc2af58d6c5bf33a2583f7f5d8&imageView2/2/w/1600",
+      "description": "以家长焦虑、学生前途等情绪施压带货，示范情绪夸张。"
+    },
+    {
+      "id": "IMG110",
+      "node_type": "image",
+      "blockId": "753249a93b76c1ce63a41820a89f5988",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpo9dk1k0b4qe9o8?sign=1796930834-ZTIxOWE0MWUtMzk4My00ZTQ2LTgzZTctNmI0ZmE0NzY5NTg1-e9430e53cf7c95b88114ed034d55c9f4-54b183f1d65a43ae6a4849709184f07a&imageView2/2/w/1600",
+      "description": "刻意夸大嘴部等外貌的动画形象，示范审丑文化。"
+    },
+    {
+      "id": "IMG111",
+      "node_type": "image",
+      "blockId": "d0364a2f994d444bf66e880a808dc4a6",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpoeuqhk06mpshfc?sign=1796930834-YTQ5NTA3MjYtZjAzZi00MjJhLTkxODMtZDc3MjRiZWY4MGRl-e9430e53cf7c95b88114ed034d55c9f4-fe1b2db63bbd01c403cb3e38150b3a59&imageView2/2/w/1600",
+      "description": "通过服装、表情与夸张五官丑化角色，示范审丑文化。"
+    },
+    {
+      "id": "IMG112",
+      "node_type": "image",
+      "blockId": "0cccd7385733ee8879da89cb17749c83",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpojq31k0b1498h8?sign=1796930834-NWE0OWVlZjUtN2JhYy00ZmZhLTlkOWMtM2JhNTlmNDVhMjll-e9430e53cf7c95b88114ed034d55c9f4-aa2274ba1404a58a5217bb2b4f4b3609&imageView2/2/w/1600",
+      "description": "漫画角色以极端丑态博眼球，示范审丑表现。"
+    },
+    {
+      "id": "IMG113",
+      "node_type": "image",
+      "blockId": "f987d1aca8ccc7a7530721983f2e5120",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpot5nhk05uoarhc?sign=1796930834-MTMxNzk4ZTYtMzE4Yi00YmY2LThhODUtYjM2OWJkODU0NDc1-e9430e53cf7c95b88114ed034d55c9f4-5f1e22e70133d228cc20cb73539b4a7a&imageView2/2/w/1600",
+      "description": "刻意装傻或反常识人设博眼球，示范低智行为表现。"
+    },
+    {
+      "id": "IMG114",
+      "node_type": "image",
+      "blockId": "c00702792a5f0497b67e71866ec5e03b",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpp3p2hk0fgsh0ac?sign=1796930834-Mzg3OTc3MTQtM2FjMS00NTZhLWI1MjMtMTdkYWI2ZjgzYzY5-e9430e53cf7c95b88114ed034d55c9f4-4e2d3f41e5a3b136d1f51c7f4b058a3a&imageView2/2/w/1600",
+      "description": "洗衣机坏了用绳悬吊旋转脱水，示范反常识夸张行为。"
+    },
+    {
+      "id": "IMG115",
+      "node_type": "image",
+      "blockId": "5a33d4dc7d366c3a70832873eb309379",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfpp8r81k01qqp9o0?sign=1796930834-M2JkNGU5Y2YtYmZmNS00YjM0LTkxZjYtZDc5ZWVmYjJmYjU3-e9430e53cf7c95b88114ed034d55c9f4-288c5bd1acd4f951382c608efa707a5a&imageView2/2/w/1600",
+      "description": "通过反常表达/行为吸睛的橙子推广图例；只按可辨认表现及低智条款判断，不补造剧情。"
+    },
+    {
+      "id": "IMG116",
+      "node_type": "image",
+      "blockId": "ae48b6fe9022ba2a97e0b3b6229c512f",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfppe2nhk0449jumk?sign=1796930834-NGNmNmJjYzctODFjYy00NTI0LTliMGItZmE5NTJiZDBkMmZk-e9430e53cf7c95b88114ed034d55c9f4-f2deffc2f61a0e4bdfa28bb29fcc9330&imageView2/2/w/1600",
+      "description": "给朋友食物加过量调料整蛊，以他人痛点博眼球。"
+    },
+    {
+      "id": "IMG117",
+      "node_type": "image",
+      "blockId": "3b6206fe225bae5ee004d53c4d589831",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfppjjdhk096o143g?sign=1796930834-NGY1ZmUxOGItZDE5Ni00OGIyLWFjNmQtZWQxNzUyZDMzMDc1-e9430e53cf7c95b88114ed034d55c9f4-b5ce5619a346979c40c4dfeb1ccf3152&imageView2/2/w/1600",
+      "description": "对同伴恶作剧使其窘迫，示范猎奇整蛊。"
+    },
+    {
+      "id": "IMG118",
+      "node_type": "image",
+      "blockId": "32d991a176d3cbaba5ce404213fce62e",
+      "source_url": "https://xhs-doc-i1.xhscdn.com/1040025031sfppo0o1k0akaqefs?sign=1796930834-NjJhNDhkNjctMTkwMC00ZGU4LWFiMzktZDkyOWJiMzE4NTJj-e9430e53cf7c95b88114ed034d55c9f4-a4a4903127fcb4f2a24186583538ad6e&imageView2/2/w/1600",
+      "description": "夸张进食动作、大量食物的吃播，示范猎奇博眼球。"
+    },
+    {
+      "id": "IMG119",
+      "node_type": "paragraph",
+      "blockId": "ead59c2b677570411d2378c7a6b3bc4d",
+      "source_url": "https://xhs-doc.xhscdn.com/1040025031lc4i66l20026h4qgk?imageView2/2/w/1600",
+      "description": "与IMG069为同一底妆场景的补充截图：称适合遮盖力要求不高者，示范局限性负评。"
+    }
+  ],
+  "storage_mode": "text-only",
+  "local_image_files": 0,
+  "simplified_at": "2026-12-04"
+}
