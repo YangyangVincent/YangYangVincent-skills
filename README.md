@@ -1,81 +1,94 @@
-[刀子剧情编剧 V4](#angst-plot-screenwriting-v4) · [小红书内容风控专家 V6](#xiaohongshu-content-audit-v6)
+# Skills
 
-# Angst Plot Screenwriting V4
+羊羊Vincent · 羊羊AIGC ｜ 创作与内容审核
 
-**刀子剧情编剧 · 羊羊Vincent / 羊羊AIGC**
+点击技能名称查看安装指令和示例，或直接下载 ZIP。
 
-> 小时候，父亲每次送她上车，都会敲两下车窗。三十年后，父亲坐上了去养老院的车。车刚起步，她追了两步，轻轻敲了两下车窗。
+| 技能 | 适合做什么 | 文件 |
+| --- | --- | --- |
+| [刀子剧情编剧 V4](#angst-plot-screenwriting-v4) | 写短剧、埋伏笔、改结局 | [目录](./angst-plot-screenwriting-v4/) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip) |
+| [视频提示词导演 V8](#video-prompt-director-v8) | 把参考图、首尾帧或分镜写成视频提示词 | [目录](./video-prompt-director-v8/) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/video-prompt-director-v8.zip) |
+| [羊羊活人感写作 V8](#yangyang-human-writing-v8) | 写文章、改口播稿，让表达更自然 | [目录](./yangyang-human-writing-v8/) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/yangyang-human-writing-v8.zip) |
+| [小红书内容风控专家 V6](#xiaohongshu-content-audit-v6) | 检查笔记和品牌合作内容的发布风险 | [目录](./xiaohongshu-content-audit-v6/) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/xiaohongshu-content-audit-v6.zip) |
 
-给 Agent 一句话、一段人物设定或一份旧稿，就可以用这个技能写出有铺垫、有因果的遗憾。它收录了 **16 种基础刀法和 8 种扩展刀法**，从人物最在乎的事出发，设计一次选择、一次错过，或一个到结尾才改变含义的动作。你可以指定结局，也可以要求全员平安。
+**用 ZIP 安装**：把下载的压缩包发给 Agent，附上这句话：
 
-## 复制给 Agent 安装
+```text
+请帮我安装附件中的 Skill。
+```
+
+## Angst Plot Screenwriting V4
+
+**刀子剧情编剧 V4** · 写短剧、埋伏笔、改结局
+
+复制给 Agent 安装：
 
 ```text
 请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/angst-plot-screenwriting-v4
 ```
 
-或[下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip)，发给 Agent 并附上这句话：
+使用示例：
 
 ```text
-请帮我安装附件中的 Skill。
+用 $angst-plot-screenwriting-v4 写一段 60 秒的短剧。女儿终于学会修收音机，父亲却已经听不清了。结尾只用一个动作，不加旁白。
 ```
 
-## 怎么用
+[返回目录](#skills)
 
-调用名是 `$angst-plot-screenwriting-v4`。可以直接用下面的例子，也可以换成自己的故事。想保留的台词、人物关系和结局，写在同一条消息里就行。
+## Video Prompt Director V8
 
-### 从一句话写出短剧
+**视频提示词导演 V8** · 把参考图、首尾帧或分镜写成视频提示词
+
+复制给 Agent 安装：
 
 ```text
-用 $angst-plot-screenwriting-v4 写一段 60 秒的短剧。女儿终于学会修收音机，父亲却已经听不清了。父女都健在，结尾只用一个动作，不加旁白。
+请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/video-prompt-director-v8
 ```
 
-### 改一段旧稿，保留原结局
+使用示例：
 
 ```text
-用 $angst-plot-screenwriting-v4 改写这段戏。保留最后一句话，提前埋一个日常细节，让它在结尾有另一层意思。只交付改写后的正文。
-
-原稿：小满回到老街，发现面馆明天就要拆了。她想了很久，还是走了进去。老板抬起头问她：“还是两副碗筷？”
+用 $video-prompt-director-v8 根据这张图写一段 8 秒视频提示词，镜头缓慢推近，人物回头看向窗外。
 ```
 
-### 先比较方案，再决定怎么写
+[返回目录](#skills)
+
+## Yangyang Human Writing V8
+
+**羊羊活人感写作 V8** · 写文章、改口播稿，让表达更自然
+
+复制给 Agent 安装：
 
 ```text
-用 $angst-plot-screenwriting-v4 给我三个不同的结尾。两位老朋友约好退休后一起开书店，开业那天却只来了一个人。不写死亡或意外。每个方案写清楚前面要埋的伏笔和最后一个镜头。
+请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/yangyang-human-writing-v8
 ```
 
-## 文件与使用范围
+使用示例：
 
-- [技能正文](./angst-plot-screenwriting-v4/SKILL.md) · 24 种刀法、创作方法和改稿自检
-- [界面配置](./angst-plot-screenwriting-v4/agents/openai.yaml) · 显示名称、简介和默认提示词
-- [独立安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip) · 解压后与仓库里的技能目录一致
+```text
+用 $yangyang-human-writing-v8 把下面这段改成一条朋友圈，保留原意，写得像在跟朋友聊天。
+```
 
-原创作者为羊羊Vincent、羊羊AIGC。**仅供学习交流，不可商用。**
+[返回目录](#skills)
 
----
+## Xiaohongshu Content Audit V6
 
-# Xiaohongshu Content Audit V6
+**小红书内容风控专家 V6** · 检查笔记和品牌合作内容的发布风险
 
-**小红书内容风控专家 · 羊羊Vincent / 羊羊AIGC**
-
-发布小红书笔记或品牌合作内容前，把文案、图片、视频或音频发给 Agent。它会对照小红书规则和中国广告法律，标出问题位置，区分明确违规、潜在风险和待核实项，并给出依据和修改建议。
-
-## 复制给 Agent 安装
+复制给 Agent 安装：
 
 ```text
 请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/xiaohongshu-content-audit-v6
 ```
 
-或[下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/xiaohongshu-content-audit-v6.zip)，发给 Agent 并附上这句话：
+使用示例：
 
 ```text
-请帮我安装附件中的 Skill。
+用 $xiaohongshu-content-audit-v6 审核这篇小红书合作笔记，标出风险原句、等级和依据，再给出保留原语气的改法。
 ```
 
-## 怎么用
+[返回目录](#skills)
 
-```text
-用 $xiaohongshu-content-audit-v6 审核这篇小红书合作笔记，标出风险原句、风险等级和依据，再给我一版保留原语气的改法。
-```
+---
 
-原创作者为羊羊Vincent、羊羊AIGC。**仅供学习交流，不可商用。**
+原创作者：羊羊Vincent、羊羊AIGC。仅供学习交流，不可商用。
