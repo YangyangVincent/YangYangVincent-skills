@@ -1,4 +1,4 @@
-[← 返回技能目录](https://github.com/YangyangVincent/Skills#skills) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/xiaohongshu-content-audit-v6.zip) · [查看技能文件](https://github.com/YangyangVincent/Skills/tree/main/xiaohongshu-content-audit-v6)
+[← 返回技能目录](https://github.com/YangyangVincent/Skills#ai-skills) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/xiaohongshu-content-audit-v6.zip) · [查看技能文件](https://github.com/YangyangVincent/Skills/tree/main/skills/publishing/xiaohongshu-content-audit-v6)
 
 # 小红书内容风控专家 V6
 
@@ -46,10 +46,10 @@ Xiaohongshu Content Audit V6
 复制给支持安装技能的 Agent：
 
 ```text
-请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/xiaohongshu-content-audit-v6
+请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/skills/publishing/xiaohongshu-content-audit-v6
 ```
 
-或将 [ZIP 安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/xiaohongshu-content-audit-v6.zip) 发给 Agent，附上这句话：
+或将 [ZIP 安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/xiaohongshu-content-audit-v6.zip) 发给 Agent，附上这句话：
 
 ```text
 请帮我安装附件中的 Skill。
@@ -57,6 +57,6 @@ Xiaohongshu Content Audit V6
 
 ---
 
-[返回技能目录](https://github.com/YangyangVincent/Skills#skills) · [技能正文](https://github.com/YangyangVincent/Skills/blob/main/xiaohongshu-content-audit-v6/SKILL.md) · [界面配置](https://github.com/YangyangVincent/Skills/blob/main/xiaohongshu-content-audit-v6/agents/openai.yaml)
+[返回技能目录](https://github.com/YangyangVincent/Skills#ai-skills) · [技能正文](https://github.com/YangyangVincent/Skills/blob/main/skills/publishing/xiaohongshu-content-audit-v6/SKILL.md) · [界面配置](https://github.com/YangyangVincent/Skills/blob/main/skills/publishing/xiaohongshu-content-audit-v6/agents/openai.yaml)
 
 原创作者：羊羊Vincent、羊羊AIGC。仅供学习交流，不可商用。

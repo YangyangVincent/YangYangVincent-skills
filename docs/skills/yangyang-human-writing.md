@@ -1,4 +1,4 @@
-[← 返回技能目录](https://github.com/YangyangVincent/Skills#skills) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/yangyang-human-writing-v8.zip) · [查看技能文件](https://github.com/YangyangVincent/Skills/tree/main/yangyang-human-writing-v8)
+[← 返回技能目录](https://github.com/YangyangVincent/Skills#ai-skills) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/yangyang-human-writing-v8.zip) · [查看技能文件](https://github.com/YangyangVincent/Skills/tree/main/skills/writing/yangyang-human-writing-v8)
 
 # 羊羊活人感写作 V8
 
@@ -45,10 +45,10 @@ Yangyang Human Writing V8
 复制给支持安装技能的 Agent：
 
 ```text
-请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/yangyang-human-writing-v8
+请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/skills/writing/yangyang-human-writing-v8
 ```
 
-或将 [ZIP 安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/yangyang-human-writing-v8.zip) 发给 Agent，附上这句话：
+或将 [ZIP 安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/yangyang-human-writing-v8.zip) 发给 Agent，附上这句话：
 
 ```text
 请帮我安装附件中的 Skill。
@@ -56,6 +56,6 @@ Yangyang Human Writing V8
 
 ---
 
-[返回技能目录](https://github.com/YangyangVincent/Skills#skills) · [技能正文](https://github.com/YangyangVincent/Skills/blob/main/yangyang-human-writing-v8/SKILL.md) · [界面配置](https://github.com/YangyangVincent/Skills/blob/main/yangyang-human-writing-v8/agents/openai.yaml)
+[返回技能目录](https://github.com/YangyangVincent/Skills#ai-skills) · [技能正文](https://github.com/YangyangVincent/Skills/blob/main/skills/writing/yangyang-human-writing-v8/SKILL.md) · [界面配置](https://github.com/YangyangVincent/Skills/blob/main/skills/writing/yangyang-human-writing-v8/agents/openai.yaml)
 
 原创作者：羊羊Vincent、羊羊AIGC。仅供学习交流，不可商用。

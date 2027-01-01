@@ -1,4 +1,4 @@
-[← 返回技能目录](https://github.com/YangyangVincent/Skills#skills) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip) · [查看技能文件](https://github.com/YangyangVincent/Skills/tree/main/angst-plot-screenwriting-v4)
+[← 返回技能目录](https://github.com/YangyangVincent/Skills#ai-skills) · [下载 ZIP](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/angst-plot-screenwriting-v4.zip) · [查看技能文件](https://github.com/YangyangVincent/Skills/tree/main/skills/screenwriting/angst-plot-screenwriting-v4)
 
 # 刀子剧情编剧 V4
 
@@ -41,10 +41,10 @@ Angst Plot Screenwriting V4
 复制给支持安装技能的 Agent：
 
 ```text
-请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/angst-plot-screenwriting-v4
+请帮我安装这个 Skill：https://github.com/YangyangVincent/Skills/tree/main/skills/screenwriting/angst-plot-screenwriting-v4
 ```
 
-或将 [ZIP 安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/angst-plot-screenwriting-v4.zip) 发给 Agent，附上这句话：
+或将 [ZIP 安装包](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/angst-plot-screenwriting-v4.zip) 发给 Agent，附上这句话：
 
 ```text
 请帮我安装附件中的 Skill。
@@ -52,6 +52,6 @@ Angst Plot Screenwriting V4
 
 ---
 
-[返回技能目录](https://github.com/YangyangVincent/Skills#skills) · [技能正文](https://github.com/YangyangVincent/Skills/blob/main/angst-plot-screenwriting-v4/SKILL.md) · [界面配置](https://github.com/YangyangVincent/Skills/blob/main/angst-plot-screenwriting-v4/agents/openai.yaml)
+[返回技能目录](https://github.com/YangyangVincent/Skills#ai-skills) · [技能正文](https://github.com/YangyangVincent/Skills/blob/main/skills/screenwriting/angst-plot-screenwriting-v4/SKILL.md) · [界面配置](https://github.com/YangyangVincent/Skills/blob/main/skills/screenwriting/angst-plot-screenwriting-v4/agents/openai.yaml)
 
 原创作者：羊羊Vincent、羊羊AIGC。仅供学习交流，不可商用。
