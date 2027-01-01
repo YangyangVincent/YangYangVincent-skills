@@ -1,4 +1,4 @@
-# 羊羊 AIGC · 创作与开发资源库
+# 羊羊Vincent · 创作与开发资源库
 
 **YangyangVincent**　/　[使用示例](docs/README.md#使用指南)　·　[下载中心](downloads/)　·　[源码目录](skills/)　·　[收录规范](docs/README.md)
 
