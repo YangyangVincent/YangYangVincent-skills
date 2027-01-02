@@ -12,6 +12,7 @@
 | 视频 | [**视频提示词导演 V8**](docs/skills/video-prompt-director.md) | 把参考图、首尾帧或分镜写成可用的视频提示词 | [源码](skills/video/video-prompt-director-v8/) · [ZIP ↓](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/video-prompt-director-v8.zip) |
 | 写作 | [**羊羊活人感写作 V8**](docs/skills/yangyang-human-writing.md) | 改文章、教程和口播稿，保留自己的说话习惯 | [源码](skills/writing/yangyang-human-writing-v8/) · [ZIP ↓](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/yangyang-human-writing-v8.zip) |
 | 发布 | [**小红书内容风控专家 V6**](docs/skills/xiaohongshu-content-audit.md) | 发布前检查小红书笔记和品牌合作文案的风险 | [源码](skills/publishing/xiaohongshu-content-audit-v6/) · [ZIP ↓](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/xiaohongshu-content-audit-v6.zip) |
+| 经营 | [**一人公司变现顾问 V1**](docs/skills/solo-business-planner.md) | 比较 10 种变现路径，估算接单能力，制定 30 天获客计划 | [源码](skills/business/solo-business-planner/) · [ZIP ↓](https://github.com/YangyangVincent/Skills/raw/refs/heads/main/downloads/skills/solo-business-planner-v1.zip) |
 
 ## 怎么搭配
 
@@ -28,4 +29,4 @@
 
 ---
 
-原创作者 · 羊羊Vincent / 羊羊AIGC　｜　以上四款 Skill 仅供学习交流，不可商用。其他项目请查看各自的许可说明。
+原创作者 · 羊羊Vincent / 羊羊AIGC　｜　表中前四款 Skill 仅供学习交流，不可商用。其他项目请查看各自的许可说明。
